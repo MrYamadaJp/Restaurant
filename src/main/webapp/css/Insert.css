@@ -1,0 +1,110 @@
+/* ページ全体のスタイル設定 */
+body {
+  font-family: 'Segoe UI', sans-serif; /* フォントをSegoe UI（なければsans-serif）に設定 */
+  background-color: #f9f9f9;           /* 背景色を薄いグレーに */
+  margin: 0;                          /* ページの余白をリセット */
+  color: #333;                       /* 文字色を濃いグレーに */
+  display: flex;                     /* フレックスボックスを使用して中身を配置 */
+  justify-content: center;           /* 水平方向に中央寄せ */
+  align-items: flex-start;           /* 垂直方向は上揃え */
+  min-height: 100vh;                 /* ビューポートの高さに合わせて最小高さを設定 */
+  padding: 40px 20px;                /* 上下40px、左右20pxの余白を内側に追加 */
+  box-sizing: border-box;            /* パディングやボーダーを含めて幅・高さを計算 */
+}
+
+/* フォーム全体のスタイル */
+form {
+  max-width: 520px;                  /* 最大幅520px */
+  background: #fff;                  /* 背景色は白 */
+  padding: 24px;                    /* 内側の余白を24px */
+  border-radius: 8px;               /* 角を丸く8px */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* 薄い影を付けて浮き上がらせる */
+  width: 100%;                     /* 親要素の幅いっぱいに広げる */
+  box-sizing: border-box;          /* パディングとボーダーを含めて幅を計算 */
+}
+
+/* 見出し（h1）のスタイル */
+h1 {
+  text-align: center;               /* テキストを中央揃え */
+  color: #2c3e50;                  /* 濃い青グレーの文字色 */
+  margin-top: 0;                   /* 上のマージンを0に */
+  margin-bottom: 24px;             /* 下のマージンは24px */
+}
+
+/* ラベル（label）のスタイル */
+label {
+  display: block;                  /* ブロック要素化して縦に並べる */
+  margin-top: 16px;               /* 上に16pxの余白 */
+  font-weight: bold;              /* 太字 */
+}
+
+/* ラベル内の必須マークのスタイル */
+label .required {
+  color: #b00020;                 /* 赤色で強調 */
+  margin-left: 4px;               /* 左に4pxの余白 */
+}
+
+/* 入力フィールド（input）とボタン（button）の共通スタイル */
+input, button {
+  padding: 10px;                  /* 内側の余白10px */
+  font-size: 14px;                /* フォントサイズ14px */
+  width: 100%;                   /* 幅は親要素いっぱい */
+  box-sizing: border-box;        /* パディングとボーダーを含めて幅を計算 */
+  margin-top: 4px;               /* 上に4pxの余白 */
+  border: 1px solid #ccc;        /* 薄いグレーの境界線 */
+  border-radius: 4px;            /* 角を4px丸く */
+}
+
+/* 補足テキスト（ヒント）のスタイル */
+.hint {
+  font-size: 12px;               /* 小さい文字サイズ */
+  color: #666;                  /* 薄いグレー */
+  margin-top: 4px;              /* 上に4pxの余白 */
+}
+
+/* エラーメッセージのスタイル */
+.err {
+  color: #b00020;               /* 赤色 */
+  font-size: 13px;              /* 少し小さめの文字 */
+  margin-top: 4px;              /* 上に4pxの余白 */
+  display: none;                /* 初期状態では非表示 */
+}
+
+/* 成功メッセージやOKメッセージのスタイル */
+.ok {
+  color: #2e7d32;               /* 緑色 */
+  font-size: 12px;              /* 小さめの文字サイズ */
+  margin-top: 4px;              /* 上に4pxの余白 */
+}
+
+/* ボタンなどのアクション用エリア */
+.actions {
+  display: flex;                /* 横並びに */
+  gap: 12px;                   /* 要素間の間隔を12px */
+  margin-top: 24px;            /* 上に24pxの余白 */
+}
+
+/* リンク風のボタン（aタグなど）のスタイル */
+.link-btn {
+  display: inline-block;        /* インラインブロック */
+  text-align: center;           /* テキスト中央揃え */
+  padding: 10px 12px;           /* 上下10px、左右12pxの余白 */
+  border: 1px solid #aaa;       /* 灰色の境界線 */
+  border-radius: 6px;           /* 角を6px丸く */
+  text-decoration: none;        /* 下線なし */
+  background-color: #f0f0f0;   /* 薄いグレー背景 */
+  color: #333;                 /* 文字色は濃いグレー */
+}
+
+/* 通常のボタンのスタイル */
+button {
+  background-color: #2e7d32;   /* 濃い緑色背景 */
+  color: white;               /* 文字は白 */
+  border: none;              /* 境界線なし */
+  cursor: pointer;          /* マウスカーソルをポインターに */
+}
+
+/* ボタンにマウスが乗った時のホバー効果 */
+button:hover {
+  background-color: #27662b; /* 少し暗い緑色に変化 */
+}

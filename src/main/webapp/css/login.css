@@ -1,0 +1,125 @@
+/* 全体のbodyスタイル */
+body {
+  font-family: 'Open Sans', sans-serif; /* フォントをOpen Sansに設定 */
+  margin: 0; /* ページの余白をリセット */
+  padding: 20px; /* 内側の余白を20pxに設定 */
+  background-color: #ffffff; /* 背景色を白に設定 */
+  color: #333; /* 文字色を濃いグレーに設定 */
+  
+  /* フレックスボックスで中央配置 */
+  display: flex; 
+  justify-content: center; /* 横方向に中央揃え */
+  align-items: center; /* 縦方向に中央揃え */
+  height: 100vh; /* 画面全体の高さを指定 */
+}
+
+/* フォーム全体のスタイル */
+form {
+  background: #f9f9f9; /* 薄いグレーの背景 */
+  padding: 32px; /* 内側の余白を32pxに */
+  border-radius: 14px; /* 角を丸く14pxの半径で */
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.08); /* 軽い影を付ける */
+  width: 100%; /* 幅は親要素に対して100% */
+  max-width: 420px; /* 最大幅を420pxに制限 */
+  box-sizing: border-box; /* パディング込みの幅計算 */
+}
+
+/* フォームのタイトル（h1）のスタイル */
+h1 {
+  text-align: center; /* テキストを中央揃え */
+  margin-bottom: 28px; /* 下の余白を28pxに */
+  font-size: 1.9rem; /* フォントサイズを大きく */
+  font-weight: bold; /* 太字 */
+  color: #333; /* 濃いグレーの文字色 */
+  letter-spacing: 0.05em; /* 文字間を広げる */
+}
+
+/* ラベルのスタイル */
+label {
+  display: block; /* ブロック要素にして改行 */
+  margin-bottom: 6px; /* 下の余白を6pxに */
+  font-weight: 600; /* やや太めのフォント */
+  font-size: 0.95rem; /* 少し小さめのフォントサイズ */
+  color: #444; /* やや濃いグレーの文字色 */
+}
+
+/* テキスト入力とパスワード入力のスタイル */
+input[type="text"],
+input[type="password"] {
+  width: 100%; /* 幅いっぱいに広げる */
+  padding: 12px; /* 内側の余白12px */
+  border: 1px solid #ccc; /* 薄いグレーの枠線 */
+  border-radius: 8px; /* 角を丸く8px */
+  background: #fff; /* 白背景 */
+  color: #333; /* 文字色は濃いグレー */
+  margin-bottom: 14px; /* 下に14pxの余白 */
+  font-size: 1rem; /* 標準的な文字サイズ */
+  transition: border-color 0.3s; /* 枠線の色変化を滑らかに */
+}
+
+/* 入力フィールドがフォーカスされた時のスタイル */
+input:focus {
+  border-color: #b8860b; /* ゴールド系の枠線色に変化 */
+  outline: none; /* デフォルトのアウトラインを消す */
+}
+
+/* ▼▼▼ ボタンのスタイル（アカウント登録画面と統一）▼▼▼ */
+button {
+  background-color: #2e7d32; /* 濃い緑色の背景 */
+  color: white; /* 文字色は白 */
+  border: none; /* 枠線なし */
+  cursor: pointer; /* マウスオーバーでカーソルを指に */
+  padding: 10px; /* 内側の余白 */
+  font-size: 14px; /* 小さめのフォントサイズ */
+  width: 100%; /* 横幅いっぱい */
+  box-sizing: border-box; /* パディング込みの幅計算 */
+  margin-top: 4px; /* 上に少し余白 */
+  border-radius: 4px; /* 少し丸みをつける */
+}
+
+/* ボタンにホバーした時の色変化 */
+button:hover {
+  background-color: #27662b; /* 少し暗い緑に変わる */
+}
+
+/* リンク風ボタンのスタイル */
+.link-btn {
+  display: inline-block; /* インラインブロックでレイアウト */
+  text-align: center; /* 文字中央揃え */
+  padding: 10px 12px; /* 内側の余白 */
+  border: 1px solid #aaa; /* 薄いグレーの枠線 */
+  border-radius: 6px; /* 丸みをつける */
+  text-decoration: none; /* 下線を消す */
+  background-color: #f0f0f0; /* 明るいグレー背景 */
+  color: #333; /* 文字色は濃いグレー */
+}
+/* ▲▲▲ ボタンデザイン統一ここまで ▲▲▲ */
+
+/* 複数ボタンの間隔設定など */
+.actions {
+  margin-top: 16px; /* 上に余白 */
+  display: flex; /* フレックスボックス */
+  flex-direction: column; /* 縦に並べる */
+  gap: 12px; /* 要素間の間隔12px */
+}
+
+/* エラーメッセージのスタイル */
+.err {
+  color: #d8000c; /* 赤色 */
+  font-size: 0.9rem; /* 少し小さめの文字 */
+  margin-top: -10px; /* 上マイナスのマージンで位置調整 */
+  margin-bottom: 12px; /* 下に余白 */
+  font-weight: 600; /* 太字 */
+}
+
+/* 画面幅480px以下のスマホ対応 */
+@media (max-width: 480px) {
+  form {
+    padding: 24px 20px; /* フォームの内側余白を減らす */
+  }
+
+  button, .link-btn {
+    font-size: 1rem; /* フォントサイズを大きく */
+    padding: 12px 0; /* 縦のパディング調整 */
+  }
+}

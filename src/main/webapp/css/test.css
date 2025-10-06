@@ -1,0 +1,116 @@
+body {
+    font-family: "Yu Gothic", sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f8f8;
+    color: #333;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 15px;
+    position: sticky;
+    z-index: 100;
+    top: 0;
+}
+
+.logo {
+  font-family: 'Georgia', serif;                  /* セリフ体（変更なし） */
+  font-size: 1.6rem;                               /* 小さめに調整（元は 2.2rem） */
+  font-weight: normal;                            /* 細めに（bold → normal） */
+  color: #ffffff;
+  letter-spacing: 0.05em;
+  padding: 16px 24px;                             /* ロゴサイズに合わせて少し調整 */
+  background-color: rgba(20, 20, 20, 0.6);
+  border-bottom: 2px solid #d7c9a7;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+.global-nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+}
+
+.global-nav li {
+    margin-right: 20px;
+}
+
+.global-nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.global-nav .active a {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    background: #fff;
+}
+
+.season-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.course-list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.course {
+    flex: 1 1 280px;
+    background: #f0f0f0;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.course h2 {
+    margin-top: 0;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.more {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #0073aa;
+}
+
+.info-links {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.notes {
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+
+.notes ul {
+    padding-left: 20px;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;   
+    position: sticky;
+    bottom: 0;
+    width: 100%;
+    z-index: 100;
+}
